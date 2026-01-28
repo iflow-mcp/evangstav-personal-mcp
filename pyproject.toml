@@ -1,5 +1,5 @@
 [project]
-name = "personal-mcp"
+name = "iflow-mcp_evangstav_personal-mcp"
 version = "0.1.0"
 description = "Personal MCP server for health and well-being tracking"
 readme = "README.md"
@@ -42,7 +42,7 @@ Repository = "https://github.com/yourusername/personal-mcp.git"
 "Bug Tracker" = "https://github.com/yourusername/personal-mcp/issues"
 
 [project.scripts]
-personal-mcp = "personal_mcp.cli:cli"
+iflow-mcp_evangstav_personal-mcp = "personal_mcp.cli:cli"
 
 [build-system]
 requires = ["hatchling"]

@@ -64,6 +64,8 @@ def cli(verbose: bool):
 def run(name: str, db_path: Optional[str]):
     """Run the MCP server."""
     try:
+        if db_path is None:
+            db_path = "personal_tracking.db"
         server = PersonalMCP(name=name, db_path=db_path)
         server.run()
     except Exception as e:
@@ -77,6 +79,8 @@ def run(name: str, db_path: Optional[str]):
 def dev(name: str, db_path: Optional[str]):
     """Run the server in development mode."""
     try:
+        if db_path is None:
+            db_path = "personal_tracking.db"
         server = PersonalMCP(name=name, db_path=db_path)
         try:
             from mcp.server.development import run_development_server
@@ -98,6 +102,8 @@ def dev(name: str, db_path: Optional[str]):
 def inspect(name: str, db_path: Optional[str]):
     """Run the server with MCP Inspector."""
     try:
+        if db_path is None:
+            db_path = "personal_tracking.db"
         server = PersonalMCP(name=name, db_path=db_path)
         try:
             from mcp.server.inspector import run_inspector

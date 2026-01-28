@@ -11,6 +11,8 @@ class PersonalMCP:
         self, name: str = "Personal Assistant", db_path: str = "personal_tracking.db"
     ) -> None:
         self.mcp = FastMCP(name)
+        if db_path is None:
+            db_path = "personal_tracking.db"
         self.db = Database(db_path)
         self.setup_tools()
         self.setup_resources()
